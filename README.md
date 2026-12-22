@@ -91,7 +91,6 @@ Visual evaluation curves are stored in `artifacts/roc_curve.png`, `artifacts/pr_
 
 <!-- TODO: Embed key sample prediction outputs or interactive dashboard link if deployed -->
 
-## License & Contact
+## Contact
 
-- **License:** See repository `LICENSE` file (if present); otherwise all rights reserved for educational/portfolio viewing.
 - **Author:** [Alireza Sepehri](https://github.com/AlirezasDev) · [LinkedIn](https://www.linkedin.com/in/alsep/) · [alsep.ir](https://alsep.ir)
